@@ -1,0 +1,65 @@
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: black;
+    text-align: justify;
+    letter-spacing: 0.5px;
+    margin: 0;
+    padding: 0;
+    background: #081b72f3;
+    color: antiquewhite;
+    
+    
+
+}
+  
+a:hover, li:hover {
+    list-style-type: circle;
+    padding: auto;
+    margin: auto;
+    text-decoration: none;
+    color: white;
+}
+
+.container {
+background: linear-gradient( to bottom, #0a0617,#2333cd,#c9f1fe);
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "links content"
+    "footer footer";
+  grid-template-columns: 1fr 3fr;
+  gap: 3px;
+  padding: 10px;
+  margin: 5%;
+
+}
+.container div {
+    background: linear-gradient( to bottom, #0a0617,#2333cd,#c9f1fe);
+  padding: 10px;
+  
+}
+.container div.header {
+  grid-area: header;
+  text-align: center;
+  background-image: url('DS BANNER.jpg');
+  background-repeat: no-repeat; 
+  background-size: cover;
+  background-position: center;
+  height: 200px; 
+  opacity: 0.8;
+}
+.container div.links {
+  grid-area: links;
+  padding-top: 35px;
+}
+.container div.content {
+  grid-area: content;
+  padding: 35px;
+  
+}
+.container div.footer {
+  grid-area: footer;
+  text-align: center;  
+  color: black;
+  background: #c9f1fe;
+}
